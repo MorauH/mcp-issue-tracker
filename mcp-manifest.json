@@ -1,0 +1,19 @@
+{
+  "name": "Issue Tracker",
+  "description": "Issue tracking for AI code analysis agents — create, query, and manage issues stored as JSON files in the space directory",
+  "version": "0.1.0",
+  "init_dirs": [],
+  "ui_resources": [],
+  "subgroups": {
+    "safe": {
+      "label": "Issue Read/Create",
+      "description": "Read issues and create new ones: create_issue, get_issue, list_issues, get_issue_counts, list_branches",
+      "tools": ["create_issue", "get_issue", "list_issues", "get_issue_counts", "list_branches"]
+    },
+    "modifying": {
+      "label": "Issue Modify",
+      "description": "Modify existing issues: update_issue_status, update_issue_notes, delete_issue",
+      "tools": ["update_issue_status", "update_issue_notes", "delete_issue"]
+    }
+  }
+}
